@@ -1,0 +1,62 @@
+[
+  {
+    "id": 201,
+    "name": "Glass Water Bottle",
+    "capacity_ml": 750,
+    "material": "Glass",
+    "color": "Transparent",
+    "brand": "PureSip",
+    "price_usd": 12.99,
+    "eco_friendly": true,
+    "rating": 4.5,
+    "image_url": "https://example.com/images/glass-water-bottle.jpg"
+  },
+  {
+    "id": 202,
+    "name": "Plastic Sports Bottle",
+    "capacity_ml": 1000,
+    "material": "BPA-Free Plastic",
+    "color": "Blue",
+    "brand": "SportHydro",
+    "price_usd": 8.50,
+    "eco_friendly": false,
+    "rating": 4.1,
+    "image_url": "https://example.com/images/plastic-sports-bottle.jpg"
+  },
+  {
+    "id": 203,
+    "name": "Stainless Steel Thermos",
+    "capacity_ml": 500,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "brand": "ThermoMax",
+    "price_usd": 19.99,
+    "eco_friendly": true,
+    "rating": 4.7,
+    "image_url": "https://example.com/images/stainless-thermos.jpg"
+  },
+  {
+    "id": 204,
+    "name": "Kids Cartoon Bottle",
+    "capacity_ml": 350,
+    "material": "Plastic (BPA-Free)",
+    "color": "Red with Prints",
+    "brand": "FunSip",
+    "price_usd": 9.99,
+    "eco_friendly": false,
+    "rating": 4.2,
+    "image_url": "https://example.com/images/kids-cartoon-bottle.jpg"
+  },
+  {
+    "id": 205,
+    "name": "Smart Hydration Bottle",
+    "capacity_ml": 750,
+    "material": "Stainless Steel + Electronics",
+    "color": "Black",
+    "brand": "HydraTech",
+    "price_usd": 39.99,
+    "eco_friendly": true,
+    "rating": 4.9,
+    "image_url": "https://example.com/images/smart-hydration-bottle.jpg"
+  }
+]
